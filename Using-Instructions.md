@@ -9,4 +9,8 @@ ECHO  — No arguments
 HELP  — No arguments
 SU    — No arguments
 FILE  — <c/rm> <File_name>
+DIR   — [Path_to_directory]
+CD    — <Path_to_directory>
+MKDIR — <File_name>
+RMDIR — <File_name>
 
