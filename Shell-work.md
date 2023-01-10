@@ -1,0 +1,1 @@
+Many popular and even unpopular systems have a so-called command prompt. This prompt has the same principle of operation. You write an instruction for the Shell and it executes it. For a list of instructions, use HELP.
