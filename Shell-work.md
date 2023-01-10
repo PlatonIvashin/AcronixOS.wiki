@@ -1,2 +1,3 @@
-Many popular and even unpopular systems have a so-called command.This command line has the same working principle. You write an instruction for the Shell and it executes it. For a list of instructions, use HELP.
-![Help in AcronixOS ](https://github.com/pie-with-jam/AcronixOS/blob/main/Wiki/Screenshots/DimonOS2.png)
+Many popular systems use the _command prompt_ to process instructions entered by the user. **This OS has the same principle**! To view a list of instructions, enter _HELP_ at the _command prompt_
+
+![Help in AcronixOS](https://github.com/pie-with-jam/AcronixOS/blob/main/Wiki/Screenshots/DimonOS2.png)
