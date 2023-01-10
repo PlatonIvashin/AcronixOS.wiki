@@ -5,3 +5,8 @@ In this article, we will talk about using instructions with arguments.
 [arg2] - optional argument
 
 CLEAR — No arguments
+ECHO  — No arguments
+HELP  — No arguments
+SU    — No arguments
+FILE  — <c/rm> <File_name>
+
