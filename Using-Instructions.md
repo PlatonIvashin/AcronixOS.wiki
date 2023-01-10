@@ -1,4 +1,4 @@
-In this article, we will talk about using instructions with arguments.
+In this article, we will talk about using instructions with arguments.<br>
 
 **Arguments**:
 <arg1> - Required argument
