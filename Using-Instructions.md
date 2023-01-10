@@ -1,16 +1,16 @@
 In this article, we will talk about using instructions with arguments.<br>
 
-**Arguments**:
-<arg1> - Required argument
-[arg2] - optional argument
+**Arguments**:<br>
+<arg1> - Required argument<br>
+[arg2] - optional argument<br>
 
-CLEAR — No arguments
-ECHO  — No arguments
-HELP  — No arguments
-SU    — No arguments
-FILE  — <c/rm> <File_name>
-DIR   — [Path_to_directory]
-CD    — <Path_to_directory>
-MKDIR — <File_name>
+CLEAR — No arguments<br>
+ECHO  — No arguments<br>
+HELP  — No arguments<br>
+SU    — No arguments<br>
+FILE  — <c/rm> <File_name><br>
+DIR   — [Path_to_directory]<br>
+CD    — <Path_to_directory><br>
+MKDIR — <File_name><br>
 RMDIR — <File_name>
 
