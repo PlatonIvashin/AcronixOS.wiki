@@ -6,9 +6,10 @@ In this article, we will talk about using instructions with arguments.<br>
 
 CLEAR    — No arguments<br>
 ECHO     — No arguments<br>
-HELP     — No arguments<br>
-SU       — No arguments<br>
-FILE     — <c/rm> <File_name><br>
+HELP     — [command]<br>
+CMGR    
+***
+
 DIR      — [Path_to_directory]<br>
 CD       — <Path_to_directory><br>
 MKDIR    — <File_name><br>
